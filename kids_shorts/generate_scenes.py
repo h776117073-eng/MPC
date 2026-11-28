@@ -13,7 +13,7 @@ OUT = ROOT / "google_studio_output"
 SCENES = OUT / "scenes"
 MANIFEST = OUT / "manifest.json"
 API = "https://generativelanguage.googleapis.com/v1beta"
-MODEL = "gemini-omni-flash-preview"
+MODEL = os.environ.get("GOOGLE_VIDEO_MODEL", "").strip()
 SCENE_SECONDS = 4
 MAX_WAIT = 20 * 60
 
@@ -235,6 +235,11 @@ def finalise(prompt_doc: dict[str, Any], manifest: dict[str, Any]) -> None:
     print(f"FINAL_VIDEO_COMPLETE duration={total['duration']:.2f}s bytes={total['bytes']}", flush=True)
 
 def main() -> int:
+    if not MODEL or "omni" in MODEL.lower():
+        raise SystemExit(
+            "BLOCKED: no non-Omni video-generation model is available through this Google AI Studio Developer API key. "
+            "This generator will not submit Omni requests. Use the Vertex AI Veo 3.1 workflow instead."
+        )
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise SystemExit("GEMINI_API_KEY is missing. No generation request was sent.")
