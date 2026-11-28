@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      GEMINI_API_KEY: \${{ secrets.GOOGLE_AI_PAID }}
+      GEMINI_API_KEY: ${{ secrets.GOOGLE_AI_PAID }}
       PYTHONUNBUFFERED: "1"
 
     steps:
@@ -42,9 +42,9 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: kids_shorts/google_studio_output
-          key: pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}
+          key: pip-pals-scenes-${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}
           restore-keys: |
-            pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}-
+            pip-pals-scenes-${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}-
 
       - name: Validate the Google AI Studio secret without printing it
         shell: bash
@@ -63,13 +63,13 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: kids_shorts/google_studio_output
-          key: pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}-\${{ github.run_id }}
+          key: pip-pals-scenes-${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}-${{ github.run_id }}
 
       - name: Upload generated videos and quality report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pip-pals-google-studio-scenes-\${{ github.run_id }}
+          name: pip-pals-google-studio-scenes-${{ github.run_id }}
           path: |
             kids_shorts/google_studio_output/
           if-no-files-found: warn
