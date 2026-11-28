@@ -7,7 +7,7 @@ from typing import Any
 import requests
 
 ROOT = Path(__file__).resolve().parent
-ASSET = ROOT / "assets" / "pip_pals_character_reference_512.jpg.b64"
+ASSET_SVG = ROOT / "assets" / "pip_pals_character_reference.svg"
 PROMPTS = ROOT / "generation_prompts.json"
 OUT = ROOT / "google_studio_output"
 SCENES = OUT / "scenes"
@@ -120,7 +120,7 @@ def generate_one(scene: dict[str, Any], reference_b64: str, key: str, manifest: 
     payload = {
         "model": MODEL,
         "input": [
-            {"type": "image", "data": reference_b64, "mime_type": "image/jpeg"},
+            {"type": "image", "data": reference_b64, "mime_type": "image/png"},
             {"type": "text", "text": prompt},
         ],
         "generation_config": {"video_config": {"task": "reference_to_video"}},
@@ -133,7 +133,7 @@ def generate_one(scene: dict[str, Any], reference_b64: str, key: str, manifest: 
     manifest["scenes"][sid] = {
         "status": "request_started", "request_hash": request_hash,
         "requested_duration_seconds": SCENE_SECONDS, "model": MODEL,
-        "reference_image": "pip_pals_character_reference_512.jpg",
+        "reference_image": "pip_pals_character_reference.png",
         "interaction_id": None,
     }
     manifest["status"] = "generating"
@@ -241,9 +241,30 @@ def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     SCENES.mkdir(parents=True, exist_ok=True)
     prompt_doc = json.loads(PROMPTS.read_text(encoding="utf-8"))
-    reference_b64 = ASSET.read_text(encoding="ascii").strip()
-    if len(reference_b64) < 10_000:
-        raise SystemExit("Character reference asset is missing or truncated. No generation request was sent.")
+    if not ASSET_SVG.exists():
+        raise SystemExit("Character reference SVG is missing. No generation request was sent.")
+    reference_png = OUT / "pip_pals_character_reference.png"
+    render = subprocess.run(
+        ["rsvg-convert", "-w", "1024", "-h", "680", str(ASSET_SVG), "-o", str(reference_png)],
+        capture_output=True, text=True
+    )
+    if render.returncode != 0:
+        raise SystemExit("Could not render the character reference SVG; no paid generation request was sent: " + render.stderr[:500])
+    reference_bytes = reference_png.read_bytes()
+    if not reference_bytes.startswith(b"\\x89PNG\\r\\n\\x1a\\n") or len(reference_bytes) < 10_000:
+        raise SystemExit("Rendered character reference failed PNG integrity checks; no generation request was sent.")
+    image_info = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "json", str(reference_png)],
+        check=True, capture_output=True, text=True
+    )
+    image_streams = json.loads(image_info.stdout).get("streams", [])
+    if not image_streams or int(image_streams[0].get("width", 0)) < 900 or int(image_streams[0].get("height", 0)) < 600:
+        raise SystemExit("Character reference resolution is below the required threshold; no generation request was sent.")
+    reference_b64 = base64.b64encode(reference_bytes).decode("ascii")
+    decoded = base64.b64decode(reference_b64, validate=True)
+    if decoded != reference_bytes:
+        raise SystemExit("Character reference Base64 round-trip failed; no generation request was sent.")
+    print(f"CHARACTER_REFERENCE_READY {image_streams[0]['width']}x{image_streams[0]['height']} bytes={len(reference_bytes)}", flush=True)
     manifest = load_manifest()
     preflight(key)
     manifest["status"] = "running"
