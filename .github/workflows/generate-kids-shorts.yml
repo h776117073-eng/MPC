@@ -1,11 +1,7 @@
-name: Generate Pip & Pals scenes with Google AI Studio
+name: Pip & Pals video generation (requires non-Omni video model)
 
 on:
-  push:
-    branches:
-      - feat/kids-shorts-farmyard-freeze-dance
-    paths:
-      - "kids_shorts/generation_trigger.json"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -19,7 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      GEMINI_API_KEY: ${{ secrets.GOOGLE_AI_PAID }}
+      GEMINI_API_KEY: ${{ secrets.GOOGLE_AI }}
+      GOOGLE_VIDEO_MODEL: ""
       PYTHONUNBUFFERED: "1"
 
     steps:
