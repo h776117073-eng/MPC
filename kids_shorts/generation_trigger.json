@@ -1,0 +1,19 @@
+{
+  "run_id": "farmyard-freeze-dance-scenes-20261129",
+  "purpose": "Generate eight separate reference-guided Google AI Studio video scenes",
+  "model": "gemini-omni-flash-preview",
+  "task": "reference_to_video",
+  "duration": "4s",
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "scenes": [
+    "scene_01",
+    "scene_02",
+    "scene_03",
+    "scene_04",
+    "scene_05",
+    "scene_06",
+    "scene_07",
+    "scene_08"
+  ]
+}
