@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      KEY_GOOGLE_AI: \${{ secrets.GOOGLE_AI }}
-      KEY_GOOGLE_AI_DUBBING: \${{ secrets.GOOGLE_AI_DUBBING }}
+      KEY_GOOGLE_AI: ${{ secrets.GOOGLE_AI }}
+      KEY_GOOGLE_AI_DUBBING: ${{ secrets.GOOGLE_AI_DUBBING }}
     steps:
       - name: Checkout the kids project branch
         uses: actions/checkout@v4
@@ -31,6 +31,6 @@ jobs:
       - name: Upload model audit
         uses: actions/upload-artifact@v4
         with:
-          name: google-ai-studio-model-audit-\${{ github.run_id }}
+          name: google-ai-studio-model-audit-${{ github.run_id }}
           path: kids_shorts/model_audit_results.json
           retention-days: 14
