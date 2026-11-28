@@ -120,8 +120,8 @@ def generate_one(scene: dict[str, Any], reference_b64: str, key: str, manifest: 
     payload = {
         "model": MODEL,
         "input": [
-            {"type": "image", "data": reference_b64, "mime_type": "image/png"},
             {"type": "text", "text": prompt},
+            {"type": "image", "data": reference_b64, "mime_type": "image/png"},
         ],
         "generation_config": {"video_config": {"task": "reference_to_video"}},
         "response_format": {"type": "video", "aspect_ratio": "9:16", "resolution": "720p", "duration": f"{SCENE_SECONDS}s"},
