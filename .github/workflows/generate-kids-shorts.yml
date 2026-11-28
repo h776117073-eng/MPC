@@ -34,7 +34,7 @@ jobs:
       - name: Install FFmpeg and dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg librsvg2-bin
           python -m pip install --upgrade pip
           python -m pip install requests
 
@@ -42,9 +42,9 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: kids_shorts/google_studio_output
-          key: pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference_512.jpg.b64') }}
+          key: pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}
           restore-keys: |
-            pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference_512.jpg.b64') }}-
+            pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}-
 
       - name: Validate the Google AI Studio secret without printing it
         shell: bash
@@ -63,7 +63,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: kids_shorts/google_studio_output
-          key: pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference_512.jpg.b64') }}-\${{ github.run_id }}
+          key: pip-pals-scenes-\${{ hashFiles('kids_shorts/generation_prompts.json', 'kids_shorts/assets/pip_pals_character_reference.svg') }}-\${{ github.run_id }}
 
       - name: Upload generated videos and quality report
         if: always()
