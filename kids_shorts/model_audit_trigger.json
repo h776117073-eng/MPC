@@ -1,0 +1,8 @@
+{
+  "purpose": "Read-only inventory of available Google AI Studio models using alternate secrets",
+  "generation_requests": 0,
+  "keys": [
+    "GOOGLE_AI",
+    "GOOGLE_AI_DUBBING"
+  ]
+}
