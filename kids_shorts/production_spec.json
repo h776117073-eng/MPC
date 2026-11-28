@@ -1,0 +1,121 @@
+{
+  "channel": {
+    "working_name": "Pip & Pals Playtime",
+    "language": "English",
+    "audience": "Preschool children approximately ages 3–5",
+    "format": "YouTube Shorts",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 31
+  },
+  "characters": [
+    {
+      "id": "pip",
+      "name": "Pip",
+      "species": "fox cub",
+      "design": "orange fur, cream muzzle and chest, warm brown eyes, green/mint overalls, yellow scarf, fluffy orange tail",
+      "personality": "curious, upbeat, encouraging"
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "species": "spotted calf",
+      "design": "soft white fur, dark patches, pink muzzle, expressive eyes",
+      "personality": "gentle, playful, friendly"
+    },
+    {
+      "id": "pogo",
+      "name": "Pogo",
+      "species": "piglet",
+      "design": "round pink body, floppy ears, rosy snout, bright eyes, blue overalls",
+      "personality": "silly, bouncy, warm-hearted"
+    },
+    {
+      "id": "duckling",
+      "name": "Ducky",
+      "species": "duckling",
+      "design": "small bright-yellow duckling with orange beak and feet",
+      "personality": "energetic, cheerful"
+    }
+  ],
+  "visual_direction": {
+    "look": "colorful 3D children's-animation stills, soft plush-like materials, expressive faces, rounded silhouettes, bright daylight, clean farmyard",
+    "palette": [
+      "mint green",
+      "sunny yellow",
+      "sky blue",
+      "barn red",
+      "warm cream"
+    ],
+    "motion": "slow camera push-in on each scene, hard cuts on musical beats, deliberate still hold on FREEZE",
+    "typography": "large high-contrast white and yellow uppercase type in a deep navy rounded panel"
+  },
+  "storyboard": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 4.2,
+      "prompt": "FARMYARD FREEZE DANCE!",
+      "voiceover": "Come dance with Pip and Pals!"
+    },
+    {
+      "start_seconds": 4.2,
+      "end_seconds": 8.4,
+      "prompt": "STOMP LIKE A COW!",
+      "voiceover": "Stomp like a cow!"
+    },
+    {
+      "start_seconds": 8.4,
+      "end_seconds": 12.6,
+      "prompt": "WIGGLE LIKE A PIG!",
+      "voiceover": "Wiggle like a pig!"
+    },
+    {
+      "start_seconds": 12.6,
+      "end_seconds": 16.8,
+      "prompt": "WADDLE LIKE A DUCK!",
+      "voiceover": "Waddle like a duck!"
+    },
+    {
+      "start_seconds": 16.8,
+      "end_seconds": 21,
+      "prompt": "DANCE, DANCE, DANCE!",
+      "voiceover": "Dance, dance, dance!"
+    },
+    {
+      "start_seconds": 21,
+      "end_seconds": 25.2,
+      "prompt": "READY… FREEZE!",
+      "voiceover": "Freeze!",
+      "hold": true
+    },
+    {
+      "start_seconds": 25.2,
+      "end_seconds": 29.4,
+      "prompt": "CAN YOU FREEZE?",
+      "voiceover": "Can you freeze?"
+    },
+    {
+      "start_seconds": 29.4,
+      "end_seconds": 31.1,
+      "prompt": "YOU DID IT!",
+      "voiceover": "You did it!"
+    }
+  ],
+  "audio": {
+    "music": "Original locally synthesised playful instrumental; no borrowed melody",
+    "temporary_voice": "Offline eSpeak en-US synthetic voice; replace before publication",
+    "sample_rate_hz": 48000,
+    "channels": 2
+  },
+  "generation_and_privacy": {
+    "google_ai_studio_api_called": false,
+    "runway_video_api_called": false,
+    "canva_video_generation_called": false,
+    "github_actions_triggered": false,
+    "existing_mpc_files_modified": false
+  },
+  "limitations": [
+    "Characters are represented by generated still illustrations with camera motion, not continuous character animation.",
+    "The synthetic voice is a temporary placeholder, not a final voice performance.",
+    "The scene illustrations contain small visual variations in character design; lock the character sheet before producing a longer series."
+  ]
+}
