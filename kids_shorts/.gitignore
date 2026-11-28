@@ -1,0 +1,8 @@
+assets/*.png
+scenes/
+audio/
+segment_*.mp4
+concat_video.mp4
+segments.txt
+Farmyard_Freeze_Dance.mp4
+thumbnail.png
