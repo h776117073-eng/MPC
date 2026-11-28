@@ -1,0 +1,26 @@
+{
+  "title": "Farmyard Freeze Dance!",
+  "channel": "Pip & Pals Playtime",
+  "format": "YouTube Shorts 9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "duration_seconds": 31.066667,
+  "audio": {
+    "voice": "Local eSpeak en-US TTS prototype",
+    "music": "Original procedural instrumental",
+    "sample_rate_hz": 48000,
+    "channels": 2
+  },
+  "visuals": {
+    "scenes": 8,
+    "motion": "Slow Ken Burns zoom; hard cuts on beat",
+    "fully_frame_animated_characters": false
+  },
+  "api_usage": {
+    "Google_AI_Studio": false,
+    "Runway": false,
+    "Canva_video_generation": false,
+    "GitHub_Actions": false
+  },
+  "note": "Local review draft assembled from generated still illustrations and offline audio; not ready to publish as a fully animated series."
+}
