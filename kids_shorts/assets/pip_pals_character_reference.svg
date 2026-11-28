@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="680" viewBox="0 0 1024 680">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#dff7ef"/><stop offset="1" stop-color="#fff1d7"/></linearGradient>
+ <linearGradient id="fox" x2="0" y2="1"><stop stop-color="#ffad37"/><stop offset="1" stop-color="#e8681e"/></linearGradient>
+ <linearGradient id="pink" x2="0" y2="1"><stop stop-color="#ffb2bb"/><stop offset="1" stop-color="#ed7d91"/></linearGradient>
+ <linearGradient id="white" x2="0" y2="1"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e8e0"/></linearGradient>
+ <linearGradient id="green" x2="0" y2="1"><stop stop-color="#55c68c"/><stop offset="1" stop-color="#23845c"/></linearGradient>
+ <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#63c7ed"/><stop offset="1" stop-color="#267dab"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="1024" height="680" rx="32" fill="url(#bg)"/>
+<text x="512" y="63" text-anchor="middle" font-family="DejaVu Sans" font-size="34" font-weight="bold" fill="#245b64">PIP &amp; PALS • CHARACTER MODEL SHEET</text>
+<g transform="translate(40,95)">
+ <rect width="290" height="520" rx="26" fill="#fff" opacity=".74"/>
+ <ellipse cx="145" cy="472" rx="100" ry="16" fill="#6a8877" opacity=".22" filter="url(#shadow)"/>
+ <!-- Pip tail -->
+ <path d="M88 393 C30 373 44 315 83 321 C127 325 119 370 88 393" fill="url(#fox)" stroke="#8f421e" stroke-width="6"/>
+ <path d="M62 344 C46 334 53 321 72 328 C85 333 87 348 78 359" fill="#fff0d9"/>
+ <!-- feet legs -->
+ <path d="M105 390 L101 455 Q100 475 119 478 L143 478 Q157 475 150 460 L145 390" fill="#d96725" stroke="#963f1d" stroke-width="5"/>
+ <path d="M164 390 L161 458 Q161 477 181 479 L203 478 Q219 473 209 456 L203 390" fill="#d96725" stroke="#963f1d" stroke-width="5"/>
+ <ellipse cx="126" cy="472" rx="31" ry="17" fill="#713e2c"/><ellipse cx="185" cy="472" rx="31" ry="17" fill="#713e2c"/>
+ <!-- body -->
+ <path d="M87 250 Q145 224 202 250 L222 402 Q145 432 69 402Z" fill="url(#fox)" stroke="#963f1d" stroke-width="6"/>
+ <ellipse cx="145" cy="325" rx="60" ry="86" fill="#fff0dc"/>
+ <!-- overalls -->
+ <path d="M76 303 Q144 280 214 304 L207 414 Q144 438 83 414Z" fill="url(#green)" stroke="#176548" stroke-width="6"/>
+ <path d="M102 281 L103 317 M188 281 L187 317" stroke="#176548" stroke-width="17" stroke-linecap="round"/>
+ <path d="M102 286 L101 314 M188 286 L189 314" stroke="#4ee0a0" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="102" cy="316" r="9" fill="#f6ce57" stroke="#986a25" stroke-width="3"/><circle cx="188" cy="316" r="9" fill="#f6ce57" stroke="#986a25" stroke-width="3"/>
+ <rect x="117" y="345" width="56" height="37" rx="8" fill="#2a9b6a" stroke="#176548" stroke-width="4"/>
+ <!-- head/ears -->
+ <path d="M75 127 L58 40 Q54 15 79 33 L131 91 M169 91 L222 31 Q244 11 244 42 L224 137" fill="url(#fox)" stroke="#963f1d" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M77 91 L74 56 L105 94 M195 94 L228 55 L220 99" fill="#f4b0a0"/>
+ <ellipse cx="145" cy="171" rx="94" ry="91" fill="url(#fox)" stroke="#963f1d" stroke-width="7"/>
+ <ellipse cx="145" cy="206" rx="65" ry="48" fill="#fff0dc"/>
+ <ellipse cx="111" cy="164" rx="20" ry="27" fill="#fff"/><ellipse cx="179" cy="164" rx="20" ry="27" fill="#fff"/>
+ <ellipse cx="115" cy="167" rx="10" ry="16" fill="#4a2c20"/><ellipse cx="175" cy="167" rx="10" ry="16" fill="#4a2c20"/>
+ <circle cx="118" cy="160" r="5" fill="#fff"/><circle cx="178" cy="160" r="5" fill="#fff"/>
+ <path d="M96 129 Q114 118 129 129 M162 129 Q180 118 194 129" stroke="#6b351b" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <ellipse cx="145" cy="203" rx="17" ry="12" fill="#53312c"/>
+ <path d="M121 221 Q145 243 169 221" fill="none" stroke="#87372c" stroke-width="6" stroke-linecap="round"/>
+ <path d="M92 245 Q145 264 199 245 L187 283 Q145 306 103 283Z" fill="#ffcf58" stroke="#dc9c34" stroke-width="5"/>
+ <path d="M108 279 L182 279" stroke="#fff0a3" stroke-width="4"/>
+ <text x="145" y="514" text-anchor="middle" font-family="DejaVu Sans" font-size="30" font-weight="bold" fill="#b6531f">PIP • FOX</text>
+</g>
+<g transform="translate(367,95)">
+ <rect width="290" height="520" rx="26" fill="#fff" opacity=".74"/>
+ <ellipse cx="145" cy="472" rx="100" ry="16" fill="#6a8877" opacity=".22" filter="url(#shadow)"/>
+ <!-- calf legs -->
+ <path d="M88 366 L82 460 Q82 478 102 478 L124 478 Q139 473 132 454 L132 366" fill="url(#white)" stroke="#6e675b" stroke-width="6"/>
+ <path d="M165 366 L164 455 Q164 476 184 478 L207 477 Q222 471 211 452 L207 366" fill="url(#white)" stroke="#6e675b" stroke-width="6"/>
+ <ellipse cx="106" cy="473" rx="29" ry="15" fill="#554d46"/><ellipse cx="191" cy="473" rx="29" ry="15" fill="#554d46"/>
+ <!-- body -->
+ <path d="M78 238 Q145 215 214 239 L222 392 Q145 426 68 392Z" fill="url(#white)" stroke="#827e72" stroke-width="6"/>
+ <path d="M85 276 Q113 257 134 281 Q142 308 108 326 Q80 316 85 276 M169 330 Q203 309 217 341 L211 379 Q184 388 163 365Z" fill="#3f454b"/>
+ <path d="M88 304 Q145 282 210 305 L205 416 Q145 432 84 416Z" fill="#f18da8" stroke="#b95777" stroke-width="6"/>
+ <path d="M111 278 L111 315 M180 278 L180 315" stroke="#b95777" stroke-width="17" stroke-linecap="round"/>
+ <path d="M111 283 L111 313 M180 283 L180 313" stroke="#ffb8cf" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="111" cy="315" r="9" fill="#f4d06d" stroke="#98753b" stroke-width="3"/><circle cx="180" cy="315" r="9" fill="#f4d06d" stroke="#98753b" stroke-width="3"/>
+ <rect x="119" y="349" width="54" height="35" rx="8" fill="#e77799" stroke="#b95777" stroke-width="4"/>
+ <!-- head ears horns -->
+ <path d="M68 135 Q25 106 34 153 Q42 181 76 180 M213 135 Q257 108 250 153 Q244 180 213 182" fill="#fff" stroke="#827e72" stroke-width="7"/>
+ <path d="M93 94 Q69 45 92 43 Q118 54 122 100 M170 100 Q177 51 204 43 Q219 65 193 111" fill="#f8f4e8" stroke="#827e72" stroke-width="6"/>
+ <ellipse cx="145" cy="170" rx="91" ry="91" fill="url(#white)" stroke="#827e72" stroke-width="7"/>
+ <path d="M70 144 Q78 111 113 121 Q130 144 103 157 Q81 165 70 144 M172 112 Q204 105 221 133 Q217 164 187 158 Q166 145 172 112" fill="#444b50"/>
+ <ellipse cx="111" cy="166" rx="19" ry="25" fill="#fff"/><ellipse cx="176" cy="166" rx="19" ry="25" fill="#fff"/>
+ <ellipse cx="114" cy="169" rx="9" ry="15" fill="#4a3026"/><ellipse cx="173" cy="169" rx="9" ry="15" fill="#4a3026"/>
+ <circle cx="117" cy="163" r="4.8" fill="#fff"/><circle cx="176" cy="163" r="4.8" fill="#fff"/>
+ <ellipse cx="145" cy="208" rx="54" ry="40" fill="#f49a9e"/>
+ <ellipse cx="145" cy="199" rx="36" ry="21" fill="#f47b86"/>
+ <ellipse cx="132" cy="196" rx="6" ry="9" fill="#a94854"/><ellipse cx="158" cy="196" rx="6" ry="9" fill="#a94854"/>
+ <path d="M127 228 Q145 245 164 228" fill="none" stroke="#9c4149" stroke-width="5" stroke-linecap="round"/>
+ <!-- flower -->
+ <g transform="translate(207,100)"><circle cx="0" cy="-12" r="12" fill="#ff86ae"/><circle cx="12" cy="0" r="12" fill="#ff86ae"/><circle cx="0" cy="12" r="12" fill="#ff86ae"/><circle cx="-12" cy="0" r="12" fill="#ff86ae"/><circle r="8" fill="#ffd85b"/></g>
+ <text x="145" y="514" text-anchor="middle" font-family="DejaVu Sans" font-size="30" font-weight="bold" fill="#ad5470">DAISY • COW</text>
+</g>
+<g transform="translate(694,95)">
+ <rect width="290" height="520" rx="26" fill="#fff" opacity=".74"/>
+ <ellipse cx="145" cy="472" rx="100" ry="16" fill="#6a8877" opacity=".22" filter="url(#shadow)"/>
+ <!-- pig legs -->
+ <path d="M94 371 L92 458 Q92 477 113 478 L133 477 Q148 473 140 452 L139 371" fill="#ee8b96" stroke="#b95160" stroke-width="6"/>
+ <path d="M159 371 L158 454 Q158 476 179 478 L202 477 Q216 473 207 451 L204 371" fill="#ee8b96" stroke="#b95160" stroke-width="6"/>
+ <ellipse cx="116" cy="473" rx="30" ry="15" fill="#a94e57"/><ellipse cx="190" cy="473" rx="30" ry="15" fill="#a94e57"/>
+ <!-- body -->
+ <path d="M72 245 Q145 216 218 245 L222 399 Q145 431 68 399Z" fill="url(#pink)" stroke="#b95160" stroke-width="6"/>
+ <!-- overalls -->
+ <path d="M76 298 Q145 281 214 298 L210 416 Q145 437 81 416Z" fill="url(#blue)" stroke="#286487" stroke-width="6"/>
+ <path d="M105 281 L106 315 M186 281 L184 315" stroke="#286487" stroke-width="18" stroke-linecap="round"/>
+ <path d="M105 285 L106 312 M186 285 L184 312" stroke="#9be7ff" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="106" cy="315" r="9" fill="#f4d06d" stroke="#98753b" stroke-width="3"/><circle cx="184" cy="315" r="9" fill="#f4d06d" stroke="#98753b" stroke-width="3"/>
+ <rect x="118" y="350" width="54" height="35" rx="8" fill="#378cb6" stroke="#286487" stroke-width="4"/>
+ <!-- ears -->
+ <path d="M79 135 Q43 67 83 61 Q119 75 112 144 M178 144 Q174 76 216 61 Q250 70 217 140" fill="#f49ca7" stroke="#b95160" stroke-width="7"/>
+ <ellipse cx="145" cy="170" rx="91" ry="91" fill="url(#pink)" stroke="#b95160" stroke-width="7"/>
+ <!-- eyes -->
+ <ellipse cx="112" cy="156" rx="21" ry="27" fill="#fff"/><ellipse cx="179" cy="156" rx="21" ry="27" fill="#fff"/>
+ <ellipse cx="116" cy="160" rx="11" ry="16" fill="#243c57"/><ellipse cx="175" cy="160" rx="11" ry="16" fill="#243c57"/>
+ <circle cx="119" cy="153" r="5" fill="#fff"/><circle cx="178" cy="153" r="5" fill="#fff"/>
+ <path d="M97 120 Q114 111 130 122 M162 122 Q180 111 195 122" stroke="#934955" stroke-width="8" stroke-linecap="round" fill="none"/>
+ <!-- snout -->
+ <ellipse cx="145" cy="211" rx="49" ry="34" fill="#ffbec7" stroke="#c85e70" stroke-width="5"/>
+ <ellipse cx="129" cy="208" rx="7" ry="11" fill="#a84959"/><ellipse cx="160" cy="208" rx="7" ry="11" fill="#a84959"/>
+ <path d="M127 240 Q145 254 164 240" fill="none" stroke="#98404e" stroke-width="5" stroke-linecap="round"/>
+ <!-- bow -->
+ <path d="M125 270 Q94 246 99 278 Q104 305 133 286Z M165 270 Q194 246 190 278 Q185 305 157 286Z" fill="#28b9bb" stroke="#147f88" stroke-width="5"/>
+ <ellipse cx="145" cy="279" rx="10" ry="12" fill="#5de0db" stroke="#147f88" stroke-width="4"/>
+ <text x="145" y="514" text-anchor="middle" font-family="DejaVu Sans" font-size="30" font-weight="bold" fill="#287e9d">POGO • PIG</text>
+</g>
+<text x="512" y="653" text-anchor="middle" font-family="DejaVu Sans" font-size="19" fill="#54777a">Identity reference: fixed fur colours • eyes • face shapes • costumes • signature accessories</text>
+</svg>
