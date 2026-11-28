@@ -4,5 +4,6 @@
   "keys": [
     "GOOGLE_AI",
     "GOOGLE_AI_DUBBING"
-  ]
+  ],
+  "audit_rerun": 2
 }
