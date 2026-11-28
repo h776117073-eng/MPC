@@ -124,7 +124,7 @@ def generate_one(scene: dict[str, Any], reference_b64: str, key: str, manifest: 
             {"type": "text", "text": prompt},
         ],
         "generation_config": {"video_config": {"task": "reference_to_video"}},
-        "response_format": {"type": "video", "aspect_ratio": "9:16", "duration": f"{SCENE_SECONDS}s"},
+        "response_format": {"type": "video", "aspect_ratio": "9:16", "resolution": "720p", "duration": f"{SCENE_SECONDS}s"},
         "background": False,
         "store": False,
         "stream": False,
@@ -251,7 +251,7 @@ def main() -> int:
     if render.returncode != 0:
         raise SystemExit("Could not render the character reference SVG; no paid generation request was sent: " + render.stderr[:500])
     reference_bytes = reference_png.read_bytes()
-    if not reference_bytes.startswith(b"\\x89PNG\\r\\n\\x1a\\n") or len(reference_bytes) < 10_000:
+    if not reference_bytes.startswith(bytes([137, 80, 78, 71, 13, 10, 26, 10])) or len(reference_bytes) < 10_000:
         raise SystemExit("Rendered character reference failed PNG integrity checks; no generation request was sent.")
     image_info = subprocess.run(
         ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "json", str(reference_png)],
